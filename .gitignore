@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.*
+auth.json
+
+# Node
+/node_modules
+/dist
+.vite
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Laravel
+/vendor
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+
+# PHPUnit
+.phpunit.result.cache
+/.phpunit.cache/
+
+# IDE / Editor
+/.idea/
+/.vscode/
+/.fleet/
+/.zed/
+/.nova/
+/.phpactor.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+
+# Homestead
+Homestead.json
+Homestead.yaml
