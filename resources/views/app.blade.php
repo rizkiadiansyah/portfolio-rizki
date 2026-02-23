@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfolio Rizki</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
 
     @viteReactRefresh
     @vite([

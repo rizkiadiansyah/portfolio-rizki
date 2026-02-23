@@ -2,8 +2,8 @@ import { Experience, Education, Organization, Certification, Skill, ProfileData,
 
 export const profileData: ProfileData = {
   name: "Mohamad Rizki Adiansyah",
-  title: "Backend Developer & Computer Engineering Graduate",
-  summary: "A Computer Engineering graduate from Gunadarma University with strong enthusiasm and a commitment to continuous growth. Possesses over one year of professional internship experience, with the ability to adapt to diverse tasks and organizational needs. Experienced in collaborative work environments, equipped with effective communication skills, and ready to contribute across various roles and professional challenges.",
+  title: "IT Development | Informatics Engineering Graduate",
+  summary: "A Informatics Engineering graduate from Gunadarma University with a strong enthusiasm for learning and a commitment to continuous growth. Brings over one year of professional internship experience, with the ability to adapt to diverse tasks and organizational needs. Experienced in collaborative work environments, equipped with effective communication skills, and ready to contribute across various roles and professional challenges.",
   contact: {
     address: "Pesanggrahan, South Jakarta City, Jakarta",
     phone: "085691912135",
