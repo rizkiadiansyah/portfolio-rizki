@@ -35,7 +35,8 @@ const Experience: React.FC = () => {
 
         <div className="max-w-4xl mx-auto relative">
           {/* Timeline line */}
-          <div className="absolute left-0 md:left-1/2 transform md:-translate-x-px h-full w-0.5 bg-gradient-to-b from-purple-500 to-pink-500"></div>
+          {/* Mobile: left-4 (center of dot area), Desktop: left-1/2 */}
+          <div className="absolute left-4 md:left-1/2 transform md:-translate-x-px h-full w-0.5 bg-gradient-to-b from-purple-500 to-pink-500"></div>
 
           {experiences.map((exp, index) => (
             <div
@@ -44,28 +45,37 @@ const Experience: React.FC = () => {
               className={`experience-item mb-12 relative ${
                 index % 2 === 0 ? 'md:pr-8 md:text-right' : 'md:pl-8 md:ml-auto md:text-left'
               } md:w-1/2 transition-all duration-700 transform ${
-                visibleItems.has(exp.id) 
-                  ? 'translate-y-0 opacity-100' 
-                  : index % 2 === 0 
-                    ? '-translate-x-10 opacity-0' 
-                    : 'translate-x-10 opacity-0'
+                visibleItems.has(exp.id)
+                  ? 'translate-y-0 opacity-100'
+                  : index % 2 === 0
+                  ? '-translate-x-10 opacity-0'
+                  : 'translate-x-10 opacity-0'
               }`}
             >
-              {/* Timeline dot */}
-              <div className={`absolute top-0 ${
-                index % 2 === 0 ? 'md:right-0 left-0' : 'md:left-0 left-0'
-              } w-4 h-4 bg-purple-500 rounded-full transform ${
-                index % 2 === 0 ? 'md:translate-x-1/2 -translate-x-1/2' : 'md:-translate-x-1/2 -translate-x-1/2'
-              } ring-4 ring-slate-900 z-10`}></div>
+              {/*
+                Timeline dot:
+                - Mobile: always left-4, -translate-x-1/2 → titik selalu di tengah garis kiri
+                - Desktop even (kanan): right-0, translate-x-1/2 → titik di tepi kanan card, nempel ke garis tengah
+                - Desktop odd (kiri): left-0, -translate-x-1/2 → titik di tepi kiri card, nempel ke garis tengah
+              */}
+              <div
+                className={`absolute top-5 w-4 h-4 bg-purple-500 rounded-full ring-4 ring-slate-900 z-10
+                  left-4 -translate-x-1/2
+                  ${index % 2 === 0
+                    ? 'md:left-auto md:right-0 md:translate-x-1/2'
+                    : 'md:left-0 md:-translate-x-1/2'
+                  }
+                `}
+              ></div>
 
               {/* Content card */}
-              <div className="ml-8 md:ml-0 bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl p-6 shadow-xl hover:shadow-purple-500/20 transition-all duration-300 border border-slate-700 hover:border-purple-500/50 group">
+              <div className="ml-12 md:ml-0 bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl p-6 shadow-xl hover:shadow-purple-500/20 transition-all duration-300 border border-slate-700 hover:border-purple-500/50 group">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="text-purple-400 text-sm font-semibold">{exp.period}</span>
                   <span className="text-gray-600">•</span>
                   <span className="text-gray-400 text-sm">{exp.company}</span>
                 </div>
-                
+
                 <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-purple-400 transition-colors duration-300">
                   {exp.title}
                 </h3>

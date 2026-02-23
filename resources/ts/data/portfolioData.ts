@@ -9,7 +9,8 @@ export const profileData: ProfileData = {
     phone: "085691912135",
     email: "rizkiadiansyah890@gmail.com",
     linkedin: "linkedin.com/in/rizkiadiansyah/",
-    github: "github.com/rizkiadiansyah"
+    github: "github.com/rizkiadiansyah",
+    instagram: "instagram.com/rizkiadiansyahh"
   }
 };
 
@@ -52,6 +53,7 @@ export const projects: Project[] = [
     title: "YOLOv8 Grape Disease Detection",
     description: "Android-based application implementing YOLOv8 for detecting diseases in grape plants. Undergraduate thesis project.",
     technologies: ["Python", "YOLOv8", "TensorFlow", "Android", "Kotlin"],
+    github: "gitlab.com/rizkiadiansyahh/grapeleafdisease",
     category: "Machine Learning And Mobile Application",
     featured: true
   },
@@ -68,9 +70,20 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     id: "exp-1",
-    period: "June 2024 - Present",
+    period: "January 2026 - Present",
+    title: "IT Development Officer",
+    company: "PT Wahana Bara Sentosa (BaramultiGroup)",
+    description: [
+      "Developed and maintained web-based applications to support business operations and internal process automation.",
+      "Analyzed user requirements and translated them into functional system features with efficient database design.",
+      "Performed system testing, debugging, and optimization to ensure application performance, security, and reliability."
+    ]
+  },
+  {
+    id: "exp-2",
+    period: "June 2024 - December 2025",
     title: "Intern IT Development",
-    company: "PT Mitrabara Adiperdana Tbk",
+    company: "PT Mitrabara Adiperdana Tbk (BaramultiGroup)",
     description: [
       "Built BPM (Baramulti Project Monitoring), a web-based platform proposed by the Business Development & Investment Department for project scheduling, financial monitoring, documentation, and real-time approvals.",
       "Developed SIMPER (Sistem Pengajuan SIM Perusahaan), a web application requested by the Health and Safety (HSE) Department to manage and streamline company driver license submissions.",
@@ -78,7 +91,7 @@ export const experiences: Experience[] = [
     ]
   },
   {
-    id: "exp-2",
+    id: "exp-3",
     period: "January 2023 - January 2024",
     title: "Public Relations Staff",
     company: "BEM FTI Gunadarma University",
@@ -143,8 +156,8 @@ export const certifications: Certification[] = [
   },
   {
     id: "cert-2",
-    date: "February 2024 – August 2024",
-    title: "MSIB Program – Golang Backend Developer with Computer Vision & AI",
+    date: "February 2024 - August 2024",
+    title: "MSIB Program Golang Backend Developer with Computer Vision & AI",
     issuer: "MIKTI (Masyarakat Industri Kreatif Teknologi Informasi dan Komunikasi Indonesia)",
     description: [
       "Completed the MSIB program focused on backend development using Golang with exposure to Computer Vision and Artificial Intelligence.",

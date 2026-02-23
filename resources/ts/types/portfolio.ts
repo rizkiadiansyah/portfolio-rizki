@@ -56,5 +56,6 @@ export interface ProfileData {
     email: string;
     linkedin: string;
     github: string;
+    instagram: string;
   };
 }
